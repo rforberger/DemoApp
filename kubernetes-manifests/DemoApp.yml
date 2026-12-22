@@ -53,7 +53,7 @@ spec:
           memory: "1024Mi"
       containers:
         - name: backend-container
-          image: docker.io/rforberger/ai_job_recommendations:2026-11
+          image: docker.io/rforberger/ai-job_recommendations:2026-11_5b433ba79eaab6c73e4e8985a94ea622404513c07f0cc01bca5a14dc69b902e0
           readinessProbe:
             httpGet:
               path: /health
