@@ -1,7 +1,7 @@
 name: sbom
 on:
   push:
-    branches: [devel-sbom]
+    branches: [devel]
   release:
     types: [published]
 permissions:
